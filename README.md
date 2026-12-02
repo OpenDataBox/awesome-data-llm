@@ -1205,6 +1205,8 @@ Synthesize reasoning steps using, e.g., CoT.
 #### Statistical Provenance
 
 1. **A Watermark for Large Language Models** [[Paper](https://arxiv.org/abs/2301.10226)]
+2. **ReCaLL: Membership Inference via Relative Conditional Log-Likelihoods**
+   Roy Xie, Junlin Wang, Ruomin Huang, et al. *EMNLP 2024*. [[Paper](https://aclanthology.org/2024.emnlp-main.493/)] [[Code](https://github.com/ruoyuxie/recall)]
 
 #### Agent Execution Tracing and Replay
 
