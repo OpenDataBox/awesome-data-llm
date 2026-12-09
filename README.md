@@ -561,6 +561,8 @@ Select subset of data with the help of LLM
 
 1. **Autonomous Data Selection with Language Models for Mathematical Texts**
    Yifan Zhang, Yifan Luo, Yang Yuan, et al. *ICLR 2024.* [[Paper](https://iclr.cc/virtual/2024/22423)]
+2. **MIRA: Mid-training Rubric Anchoring for Source-Aware Data Selection**
+   Haowen Wang, Yaxin Du, Jian Yang, et al. *arXiv 2026.* [[Paper](https://arxiv.org/abs/2605.30288)]
 
 ### 1.5 Data Mixing
 
