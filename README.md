@@ -238,6 +238,8 @@ Mike Conover, Matt Hayes, Ankit Mathur, et al. *2023*. [[Source](https://www.dat
    Zhengliang Shi, Shen Gao, Lingyong Yan, et al. *arXiv 2024*. [[Paper](https://arxiv.org/abs/2405.16533)]
 5. **Enhancing Chat Language Models by Scaling High-quality Instructional Conversations**
    Ning Ding, Yulin Chen, Bokai Xu, et al. *EMNLP 2023*. [[Paper](https://aclanthology.org/2023.emnlp-main.183/)]
+6. **Function-Aware Fill-in-the-Middle as Mid-Training for Coding Agent Foundation Models**
+   Yubo Wang, Jiarong Liang, Yuxuan Zhang, et al. *arXiv 2026*. [[Paper](https://arxiv.org/abs/2607.12463)] [[Github](https://github.com/TIGER-AI-Lab/FIM-Midtraining)] [[Dataset](https://huggingface.co/datasets/TIGER-Lab/FIM-Midtraining-400K)]
 
 ## 1 Data Processing for LLM
 
