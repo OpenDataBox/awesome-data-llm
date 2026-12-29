@@ -1215,6 +1215,9 @@ Synthesize reasoning steps using, e.g., CoT.
 1. **OrcaReplay**: Records LLM requests, responses, and tool
    interactions as local traces for replay and debugging.
    [[Code](https://github.com/Continuum-AI-Corp/OrcaReplay)]
+2. **NeoMundi Agentic Metrology**: Build ordered mission manifests from recorded step observations and compare aligned measurements across runs.
+
+   [[Code](https://github.com/neomundi-io/n8n-nodes-neomundi)]
 
 ## 4 LLM for Data Management
 
